@@ -1,6 +1,6 @@
 <div align="center">
 
- Technology and learning journey
+ <h1> Technology and learning journey
 
 # Hello, I'm Hakan Şimşek 👋
 
