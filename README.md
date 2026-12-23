@@ -1,51 +1,70 @@
 <div align="center">
-
- <h1> Technology and learning journey
-
-# Hello, I'm Hakan Şimşek 👋
-
-**Aspiring Software Developer · C# / .NET Learner · Exploring Cloud & AI**
-
-*Learning step by step. Building with curiosity. Sharing the process honestly.*
-
+  <img src="./assets/hakan-learning-banner.svg" alt="Hakan Şimşek — Software Development Journey" width="100%">
 </div>
 
-## About me
+<h1 align="center">Hi, I'm Hakan Şimşek 👋</h1>
 
-I'm at the beginning of my software development journey. I'm learning programming fundamentals, C# and .NET, and building practical habits with Git and GitHub. I'm also exploring cloud technologies, artificial intelligence and technical English.
+<p align="center">
+  <strong>Aspiring Software Developer</strong> · <strong>C# / .NET Learner</strong> · <strong>Exploring Cloud &amp; AI</strong>
+  <br>
+  <em>Learning step by step. Building with curiosity. Sharing the process honestly.</em>
+</p>
 
-My long-term goal is to grow into a capable software developer and contribute to real-world projects. This profile is a record of what I've actually learned and built, not a claim of professional experience I haven't gained yet.
+---
 
-## Currently learning
+<h2 align="center">🚀 My learning snapshot</h2>
 
-- **Programming:** C# fundamentals and the .NET ecosystem
-- **Developer workflow:** Git, GitHub, Markdown and version control
-- **Exploring:** Cloud computing, AI and software security
-- **Communication:** English for learning and collaboration
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><strong>🎯 FOCUS</strong><br><code>C# · .NET</code></td>
+    <td align="center" width="25%"><strong>🌱 PRACTICING</strong><br><code>Git · GitHub</code></td>
+    <td align="center" width="25%"><strong>🔭 EXPLORING</strong><br><code>Cloud · AI</code></td>
+    <td align="center" width="25%"><strong>🏆 MILESTONE</strong><br><code>4 guided exercises</code></td>
+  </tr>
+</table>
 
-## Completed GitHub Skills exercises ✅
+---
 
-These are guided beginner exercises, not independent production applications.
+## 🏆 Milestones: GitHub Skills
 
-| Exercise | What I practiced |
+Completed four guided exercises and practiced the building blocks of working with GitHub:
+
+| ✅ Exercise | 💡 What I practiced |
 | --- | --- |
 | `skills-introduction-to-github` | Repositories, branches, commits and pull requests |
 | `beceriler-iletisim-kullan-indirim` | Markdown and collaboration through GitHub |
 | `beceriler-giris-git` | Git CLI, history, differences and branching |
 | `skills-github-pages` | GitHub Pages, Jekyll and publishing a first blog post |
 
-## My development journal
+> These are guided beginner exercises—not independent production applications. I'm focused on learning the fundamentals and building from here.
 
-I'm documenting small milestones, mistakes, fixes and lessons as I learn. My next steps are to strengthen C# fundamentals, create small original projects, and explain what each project does and what I learned from it.
+## 👋 A little about me
 
-> Progress matters more to me than pretending to know everything.
+I'm at the beginning of my software development journey. I'm learning **programming fundamentals, C# and .NET**, while building practical habits with **Git and GitHub**. I'm also exploring **cloud technologies, artificial intelligence and technical English**.
 
-## Open to learning and collaboration
+My long-term goal is to grow into a capable software developer and contribute to real-world projects. This profile is a record of **what I've actually learned and built**—not a claim of professional experience I haven't gained yet.
 
-I welcome constructive feedback, beginner-friendly open-source contributions, learning communities and suitable future internship or junior opportunities as my skills develop. I prefer to demonstrate my progress through working code and clear documentation.
+## 📚 What I'm learning now
 
-**Contact:** Please use the contact options shown on my GitHub profile.
+- **Programming** — C# fundamentals and the .NET ecosystem
+- **Developer workflow** — Git, GitHub, Markdown and version control
+- **Exploring** — Cloud computing, AI and software security
+- **Communication** — English for learning and collaboration
+
+## ✍️ My development journal
+
+I'm documenting **small milestones, mistakes, fixes and lessons** as I learn. My next steps are to strengthen C# fundamentals, create small original projects, and explain what each project does and what I learned from it.
+
+> 💬 **Progress matters more to me than pretending to know everything.**
+
+## 🤝 Open to learning and collaboration
+
+I welcome **constructive feedback**, beginner-friendly open-source contributions, learning communities and suitable future internship or junior opportunities as my skills develop. I prefer to demonstrate my progress through working code and clear documentation.
+
+📬 **Contact:** Please use the contact options shown on my GitHub profile.
 
 ---
 
-<div align="center"><sub>Growing one practical step at a time. · Visual in this file was generated with Microsoft Copilot.</sub></div>
+<div align="center">
+  <sub>🌱 Growing one practical step at a time.</sub>
+</div>
